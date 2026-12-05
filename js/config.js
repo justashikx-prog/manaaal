@@ -4,11 +4,27 @@ var CONFIG = {
   from: "Ashik",
   subtitle: "Almost 7,000 km apart, but under the same sky.",
   lines: [
-    "Happy birthday, my love. Today I wish I could be right next to you.",
-    "We are almost 7,000 km apart, but you are never far from my heart.",
-    "You motivate me to think big and work harder every day. Thank you for believing in me, even from so far away.",
-    "I know this distance is hard, but it won’t be forever. There will be a day when we meet, and I will hold you and give you real flowers.",
-    "Until then, here is a little garden made just for you."
+    "lines: [
+  "Happy birthday Ma ❤️ I wish I could be right next to you today celebrating your special day giving you the biggest hug and annoying you in person 😂",
+
+  "You're the best my queen Keep going and never stop chasing your dreams I hope you know that I'll always support you in every situation through your happiest days and even your hardest ones",
+
+  "I've told you before that my love language is giving 😭 I know I can't give you everything I wish I could right now because of these 7000 km between us but hey at least I tried to make something special for you Don't judge my creativity too much okay 😂❤️",
+
+  "And yeah yeah I know I've used ChatGPT for some of this 😂 Don't start teasing me now The words might have had a little help but the feelings are completely mine Every little thing I've written here comes from my heart",
+
+  "We may be almost 7000 km apart but that doesn't mean my love for you is 7000 km away too 😭 My love will never fade just because I can't hold your hand hug you or give you real flowers today",
+
+  "Insha Allah one day I'll be right beside you on your birthday and I won't have to send you a birthday surprise through a screen anymore I'll bring you flowers give you the biggest hug and probably annoy you the whole day 😂❤️",
+
+  "May Allah bless you with a beautiful life filled with happiness good health success and endless barakah May He protect you from every hardship ease your worries and grant all the beautiful wishes in your heart Ameen 🤲🏻",
+
+  "I pray that Allah guides us towards what is best for us and if we are written for each other may He make our journey easy and bring us together at the right time Insha Allah",
+
+  "Until that day I'll keep supporting you making duas for you and reminding you how special you are to me Keep smiling my queen I'm proud of you and I hope this year gives you a million reasons to smile",
+
+  "Happy birthday once again Ma ❤️ 7000 km apart but always close to my heart"
+],"
   ],
   reasons: [
     "The way you motivate me to think big and keep going",
