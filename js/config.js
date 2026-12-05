@@ -23,7 +23,6 @@ var CONFIG = {
   "Until that day I'll keep supporting you making duas for you and reminding you how special you are to me Keep smiling my queen I'm proud of you and I hope this year gives you a million reasons to smile",
 
   "Happy birthday once again Ma ❤️ 7000 km apart but always close to my heart"
-],"
   ],
   reasons: [
     "The way you motivate me to think big and keep going",
