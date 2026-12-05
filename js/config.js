@@ -4,7 +4,6 @@ var CONFIG = {
   from: "Ashik",
   subtitle: "Almost 7,000 km apart, but under the same sky.",
   lines: [
-    "lines: [
   "Happy birthday Ma ❤️ I wish I could be right next to you today celebrating your special day giving you the biggest hug and annoying you in person 😂",
 
   "You're the best my queen Keep going and never stop chasing your dreams I hope you know that I'll always support you in every situation through your happiest days and even your hardest ones",
