@@ -1,0 +1,42 @@
+:root{--bg1:#ffe3ee;--bg2:#ffc2d9;--ink:#4a1d3a;--soft:#8a4a6b;--card:rgba(255,255,255,.75);--accent:#e0457b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg1:#1b1030;--bg2:#3b1d4a;--ink:#fff4f8;--soft:#f6c8dc;--card:rgba(255,255,255,.1);--accent:#ff8fb8}}
+:root[data-theme="dark"]{--bg1:#1b1030;--bg2:#3b1d4a;--ink:#fff4f8;--soft:#f6c8dc;--card:rgba(255,255,255,.1);--accent:#ff8fb8}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:linear-gradient(160deg,var(--bg1),var(--bg2));color:var(--ink);font-family:Georgia,"Times New Roman",serif;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+
+/* layout */
+.page{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;pointer-events:none}
+.card{pointer-events:auto;width:100%;max-width:400px;background:var(--card);backdrop-filter:blur(10px);border-radius:22px;padding:26px 24px;box-shadow:0 12px 40px rgba(0,0,0,.25);animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.card h2{margin:6px 0 8px;font-weight:normal;font-size:1.6rem}
+.card p{color:var(--soft);line-height:1.5;margin:0 0 16px}
+.big{font-size:3rem;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+
+/* form + buttons */
+button{pointer-events:auto;font:inherit;font-size:1.05rem;color:#fff;background:var(--accent);border:0;border-radius:999px;padding:12px 26px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+button.alt{background:transparent;color:var(--accent);border:2px solid var(--accent);box-shadow:none}
+button:disabled{opacity:.4;cursor:default}
+input[type=text]{width:100%;font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--accent);background:transparent;color:var(--ink);margin-bottom:12px}
+.chk{display:block;font-size:.9rem;color:var(--soft);margin:0 0 16px}
+.row{display:flex;gap:10px}
+.row button{flex:1}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.msg{min-height:1.3em;margin-top:12px;color:var(--accent);font-style:italic}
+.shake{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+
+/* garden page */
+h1{font-size:clamp(2rem,8vw,3.6rem);margin:0 0 6px;font-weight:normal;letter-spacing:.02em}
+.name{font-size:clamp(1.4rem,6vw,2.4rem);color:var(--accent);font-style:italic;margin:0 0 18px}
+.sub{color:var(--soft);margin:0 0 22px;font-size:1rem}
+.letter{pointer-events:auto;display:none;max-width:460px;max-height:62vh;overflow-y:auto;background:var(--card);backdrop-filter:blur(8px);border-radius:18px;padding:22px 24px;text-align:left;line-height:1.6;box-shadow:0 10px 40px rgba(0,0,0,.2)}
+.letter p{margin:0 0 12px;opacity:0;transform:translateY(8px);transition:opacity .8s,transform .8s}
+.letter p.in{opacity:1;transform:none}
+.sig{text-align:right;color:var(--accent);font-style:italic}
+.center{text-align:center}
+.hint{position:fixed;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom,0px));text-align:center;color:var(--soft);font-size:.9rem;pointer-events:none}
+@media (min-width:700px){.letter{max-width:620px;font-size:1.25rem;padding:30px 34px}.sub{font-size:1.2rem}button{font-size:1.2rem;padding:14px 32px}.card{max-width:460px}}
